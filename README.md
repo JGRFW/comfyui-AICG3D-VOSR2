@@ -10,6 +10,9 @@
 > 与 VOSR / VOSR2 的模型作者、节点包作者均**无隶属、赞助或背书关系**。
 > 原始版权归属与完整致谢见下方「致谢」与 [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)。
 
+> [!IMPORTANT]
+> **二进制组件已下架（2026-11-30）**：本插件核心 `.pyd`（`nodes.pyd` / `inference.pyd` / `model_store.pyd` / `settings.pyd`）为原作者未附带源码与许可证的编译组件，本项目已主动将其从仓库移除，**当前插件无法加载**。原因与恢复条件见 [REMOVAL_NOTICE.md](REMOVAL_NOTICE.md)。下文功能列表与安装说明为组件仍在时的历史状态。
+
 ---
 
 ## 这是什么
